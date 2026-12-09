@@ -1,0 +1,154 @@
+:root {
+  --bg-default: #f5f4f0;
+  --border-primary: #d9d9d9;
+
+  --text-primary: #1b1b1b;
+  --text-secondary: #333333;
+  --text-tertiary: #696969;
+  --text-headline: #e1624f;
+
+  --accent-blue: #0c51a7;
+  --accent-orange: #e95e10;
+  --accent-pink: #e5245e;
+  --accent-purple: #591b98;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  font-size: 16px;
+  background-color: var(--bg-default);
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+h3 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.headline {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-headline);
+  text-transform: uppercase;
+}
+
+.subtitle {
+  font-style: italic;
+  color: var(--text-tertiary);
+}
+
+.tags {
+  list-style: none;
+}
+.tags li {
+  font-weight: 700;
+}
+.tags li::before {
+  content: "• ";
+  color: var(--text-secondary);
+}
+
+.tag-praias {
+  color: var(--accent-blue);
+}
+.tag-compras {
+  color: var(--accent-pink);
+}
+.tag-cultura {
+  color: var(--accent-purple);
+}
+
+img {
+  width: 100%;
+  display: block;
+  border-radius: 24px;
+  object-fit: cover;
+}
+
+.card img {
+  height: 300px;
+}
+
+header,
+main,
+footer {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+header {
+  padding-top: 60px;
+  padding-bottom: 32px;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--accent-blue);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+.destaque {
+  padding-bottom: 48px;
+  border-bottom: 1px solid var(--border-primary);
+}
+.destaque .subtitle {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.destinos {
+  padding-top: 48px;
+}
+.destinos > p:not(.headline) {
+  margin: 16px 0 40px;
+}
+
+.card {
+  margin-bottom: 40px;
+}
+.card h3 {
+  margin: 16px 0 8px;
+}
+.bom-para {
+  margin-top: 20px;
+}
+
+footer {
+  padding-bottom: 48px;
+  text-align: center;
+}
+footer p:first-child {
+  border-top: 1px solid var(--border-primary);
+  padding-top: 32px;
+}
+
+.creditos {
+  margin-top: 40px;
+  font-size: 14px;
+}
